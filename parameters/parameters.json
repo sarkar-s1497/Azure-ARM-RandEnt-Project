@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "vnetName": {
+      "value": "RandEnt-VNet"
+    },
+    "storageName": {
+      "value": "randentstorage123"
+    },
+    "vmName": {
+      "value": "RandEnt-VM"
+    },
+    "adminUsername": {
+      "value": "azureuser"
+    },
+    "adminPassword": {
+      "value": "P@ssw0rd@123"
+    }
+  }
+}
+
